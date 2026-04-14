@@ -1,0 +1,31 @@
+<!-- site/index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Docker Nginx</title>
+</head>
+<body>
+    <h1>Site rodando com Nginx e Docker!</h1>
+</body>
+</html>
+
+
+
+# Usa a imagem oficial do Nginx
+FROM nginx:alpine
+
+# Define o diretório de trabalho dentro do container
+WORKDIR /usr/share/nginx/html
+
+# Copia os arquivos da pasta 'site' local para o diretório de trabalho no container
+COPY ./site .
+
+# Expose porta 80
+EXPOSE 80
+# 1. Criar a imagem
+docker build -t meu-nginx-app .
+
+# 2. Rodar o container
+docker run -d -p 8080:80 --name container-nginx meu-nginx-app
+
+
