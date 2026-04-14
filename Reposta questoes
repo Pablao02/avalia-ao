@@ -1,0 +1,5 @@
+1-A principal diferença é que o eqa vms utiliza imagens de disco pesado, enquanto o docker utiliza sistema de arquivos camadas
+todos os dados deles contidos e apagados permanentes
+2-porque não oferece resoluções de nome dns, misturar todos os contairnes em único espaço , rede customizada resolver isso com dns automatica e melhor isolamento
+
+3 -porque oferecemos segurança , portabilidade e gerenciamento superior são gerenciados pelo docker , em uma área isolada no host
